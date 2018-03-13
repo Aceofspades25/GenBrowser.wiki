@@ -11,3 +11,7 @@ Thank you to the genome database (http://www.ncbi.nlm.nih.gov/) for providing th
 This is an alpha release and hopefully more changes will be coming soon...
 
 _Please note that this application requires the Microsoft .Net framework 4.5 or above. It is available [here](http://www.microsoft.com/en-gb/download/details.aspx?id=40779)_
+
+Thanks to [browserstacks.com](http://browserstack.com/) for free testing
+
+![browserstacks.com](https://i.imgur.com/Uo2YZdU.png)
